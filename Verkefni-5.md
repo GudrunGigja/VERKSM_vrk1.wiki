@@ -27,6 +27,8 @@ svör við spurningum
 
 
 ## "Hvernig er skrefamótor ólíkur hefðbundnum DC mótor?"
-
+   Skrefamótor getur byrjað mjög hratt frá þvi að vera ekki að gera neitt, á meðan DC mótorar geta haldið meiri stöðugri straum. 
+   Sem minnir mig á munin á lax og suma hvít kjötaða fiska, þar sem lax getur sint legnur og haldið stöðugum hraða á meðan sumir hvítkjötaðir fiskar 
+   geta frekar sprett mjög hratt frá því að vera tiltölulega kyrir en þeyr fiskar verða þreyttari á undan laxinum. 
 
 ## "Í myndbandinu er talað um að skrefamótorar séu t.d. notaðir í 3d prentara, nefndu tvö önnur dæmi þar sem skrefamótorar nýtast betur en aðrar gerðir mótora."
