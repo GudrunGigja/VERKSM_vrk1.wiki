@@ -8,3 +8,4 @@ Svo þegar ég var búin að stilla hönnuninni í glowforge og laser prentaranu
 
 Síðan setti ég saman og hann virkaði ekki fullkomlega við fyrstu tilraun, svo ég fór aftur í inkscape og lagaði kassan, tennurnar á einni hlið pössuðu ekki við hinar sem þær áttu að læsast í og mynda 90° horn svo ég hækkaði bara tennurnar og bætti við einn endan og prentaði það aftur og sá kassi virkaði vel og er mjög flottur. 
 
+![](https://raw.githubusercontent.com/GudrunGigja/VERKSM_vrk1/main/arduino%20kassi.svg)
