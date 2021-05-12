@@ -1,18 +1,26 @@
 svör við spurningum
 ======================================
 
-"hver er munurinn á rafhlöðu og rafþétti?"
+## "hver er munurinn á rafhlöðu og rafþétti?"
+
     Rafhlaða býr til rafmagn með því að nota efnafræði, og geymir meira rafmagn. Rafþéttir geymir rafmagn sem honum er veitt og hleypir út rafmagni, það 
     eru t.d tegundir af rafþéttum sem taka inn hljóðstraum og filtera út bara djúpa strauma og eru það hljóð síur(audio filters) Rafþéttir geta hleupt frá 
     sér rafmagn hraðar heldur en rafhlöður, og ef straumurinn sem þeir fá er allt of veikur þá nota þeir sitt egið geymt rafmagn til að viðhalda stöðugum 
     straum sem þarfnast.
 
-"Afhverju er heppilegt að nota rafþéttir með servo motor?"
+## "Afhverju er heppilegt að nota rafþéttir með servo motor?"
+
     Servo motorar draga verulegan straum á stuttum tima, og er það álag á aflgjafa án rafþétti, sem myndi stjórna straumnum og viðhalda stöðugum straum sem 
     batteríið getur fylgt/skilið.(ekki tilbúið svar)
 
-"Hvað snýst servo motor margar gráður þegar hár púls (e. pulse) varir í 1.5 millisekúndur?"
+## "Hvað snýst servo motor margar gráður þegar hár púls (e. pulse) varir í 1.5 millisekúndur?"
+
    Hann snýst 90 gráður.
 
-"Í Controlling Servo with Potentiometer er map fallið notað. Útskýrðu hvernig fallið virkar og hvað allar (5) inntaksbreyturnar þýða."
+## "Í Controlling Servo with Potentiometer er map fallið notað. Útskýrðu hvernig fallið virkar og hvað allar (5) inntaksbreyturnar þýða."
 
+
+## "Hvernig er skrefamótor ólíkur hefðbundnum DC mótor?"
+
+
+## "Í myndbandinu er talað um að skrefamótorar séu t.d. notaðir í 3d prentara, nefndu tvö önnur dæmi þar sem skrefamótorar nýtast betur en aðrar gerðir mótora."
