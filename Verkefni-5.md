@@ -20,6 +20,7 @@ svör við spurningum
 ## "Í Controlling Servo with Potentiometer er map fallið notað. Útskýrðu hvernig fallið virkar og hvað allar (5) inntaksbreyturnar þýða."
 
 
+
 ## "Hvernig er skrefamótor ólíkur hefðbundnum DC mótor?"
 
 
