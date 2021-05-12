@@ -19,6 +19,11 @@ svör við spurningum
 
 ## "Í Controlling Servo with Potentiometer er map fallið notað. Útskýrðu hvernig fallið virkar og hvað allar (5) inntaksbreyturnar þýða."
 
+  map() functionið endurkortar númer frá einu sviði til annars, það leyfir manni að processa og umbreyta öllum hlutum(items) i iterable án þess að nota
+  explicit lykkju. 
+ inntaksbreyturnar: map(x, a,b, c,d); 
+ "map()" kortleggur x sviðið [a..b] á [c..d] 
+ lesturinn(reading) er þarna til að tákna hornið á milli 0 og 180 gráður.
 
 
 ## "Hvernig er skrefamótor ólíkur hefðbundnum DC mótor?"
