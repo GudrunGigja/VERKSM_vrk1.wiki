@@ -32,3 +32,7 @@ svör við spurningum
    geta frekar sprett mjög hratt frá því að vera tiltölulega kyrir en þeyr fiskar verða þreyttari á undan laxinum. 
 
 ## "Í myndbandinu er talað um að skrefamótorar séu t.d. notaðir í 3d prentara, nefndu tvö önnur dæmi þar sem skrefamótorar nýtast betur en aðrar gerðir mótora."
+
+   Sum diskadrif nota skrefamótora því þeir eru svo nákvæmir, svo eru þeir líka notaðir í róbota og loftnet. Skrefmótorar eru oft notaðir til að gera 
+   róbota því þeir eru flóknari en dc mótorar, hreyfing þeirra samstanda af stökum skrefum(step angle). Og eru því miklu nákvæmari.
+ 
